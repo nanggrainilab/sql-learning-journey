@@ -47,6 +47,11 @@ select p.kategori, p.total_penjualan
   from penjualan p, rata_rata r
   where p.total_penjualan > r.avg_penjualan;
 ```
+## Query Execution
+
+As shown in the screenshot below, the query uses CTEs to separate the sales aggregation and average calculation into distinct steps.
+
+![Category Sales CTE Query](../../assets/screenshots/category-sales-cte.png)
 
 ## 6. Key Takeaways
 
